@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="schema2">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/.idea/dataSources/680bfd37-562b-4a7e-b38f-a0baaf15270f/storage_v2/_src_/database/postgres.edMnLQ/schema/pg_catalog.0S1ZNQ.zip!/" />
+      <root url="jar://$PROJECT_DIR$/.idea/dataSources/680bfd37-562b-4a7e-b38f-a0baaf15270f/storage_v2/_src_/database/postgres.edMnLQ/schema/information_schema.FNRwLQ.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

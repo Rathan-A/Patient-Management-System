@@ -1,0 +1,1076 @@
+{
+    "StackEvents": [
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "91fc3d9a-d16d-4df4-82f1-690daa9dcd9f",
+            "StackName": "patient-management",
+            "LogicalResourceId": "patient-management",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::CloudFormation::Stack",
+            "Timestamp": "2025-05-10T12:49:55.968000+00:00",
+            "ResourceStatus": "CREATE_FAILED",
+            "ResourceStatusReason": "An error occurred (BadRequestException) when calling the CreateCluster operation: The target number of broker nodes must be a multiple of the number of Availability Zones in the Client subnets parameter. For example, for a cluster with subnets in 2 Availability Zones, the target number of brokers must be a multiple of 2."
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "d9a093b6-35bb-4c9f-8022-ab1026be99e4",
+            "StackName": "patient-management",
+            "LogicalResourceId": "MskCluster",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::MSK::Cluster",
+            "Timestamp": "2025-05-10T12:49:55.967000+00:00",
+            "ResourceStatus": "CREATE_FAILED",
+            "ResourceStatusReason": "An error occurred (BadRequestException) when calling the CreateCluster operation: The target number of broker nodes must be a multiple of the number of Availability Zones in the Client subnets parameter. For example, for a cluster with subnets in 2 Availability Zones, the target number of brokers must be a multiple of 2."
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "98c5f23c-7fce-46ab-a714-00ad02ee1a72",
+            "StackName": "patient-management",
+            "LogicalResourceId": "MskCluster",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::MSK::Cluster",
+            "Timestamp": "2025-05-10T12:49:55.965000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "9c910d01-14b2-47d3-974d-0625e6db5b45",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientServiceDBSubnetGroupCED49D16",
+            "PhysicalResourceId": "PatientServiceDBSubnetGroupCED49D16-1cb5c898",
+            "ResourceType": "AWS::RDS::DBSubnetGroup",
+            "Timestamp": "2025-05-10T12:49:55.941000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "f996aae7-bd4f-4f1f-b12b-0b094ee8ae04",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientServiceDBSubnetGroupCED49D16",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::RDS::DBSubnetGroup",
+            "Timestamp": "2025-05-10T12:49:55.937000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "7a2f6d7a-05af-486e-b419-785820027be8",
+            "StackName": "patient-management",
+            "LogicalResourceId": "AuthServiceDBSubnetGroupCFE5A552",
+            "PhysicalResourceId": "AuthServiceDBSubnetGroupCFE5A552-fedb4c89",
+            "ResourceType": "AWS::RDS::DBSubnetGroup",
+            "Timestamp": "2025-05-10T12:49:55.923000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "f0982bb4-621f-4583-befa-7ac1351c2f49",
+            "StackName": "patient-management",
+            "LogicalResourceId": "AuthServiceDBSubnetGroupCFE5A552",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::RDS::DBSubnetGroup",
+            "Timestamp": "2025-05-10T12:49:55.918000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "b9381d81-5a00-4773-9bc2-27247d71c6e0",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementVPCPrivateSubnet1RouteTableAssociationAA604973",
+            "PhysicalResourceId": "rtbassoc-9dd864dd8aaf0de0f",
+            "ResourceType": "AWS::EC2::SubnetRouteTableAssociation",
+            "Timestamp": "2025-05-10T12:49:55.905000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "527cc4f7-cd5e-40f8-9767-8a941bf4c0dc",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementVPCPrivateSubnet1RouteTableAssociationAA604973",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::EC2::SubnetRouteTableAssociation",
+            "Timestamp": "2025-05-10T12:49:55.901000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "d0e6c306-b6c2-47fa-a16f-fdf427645280",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementVPCPublicSubnet2RouteTableAssociationCAC8BA09",
+            "PhysicalResourceId": "rtbassoc-b3ae0e5ee9e0f364d",
+            "ResourceType": "AWS::EC2::SubnetRouteTableAssociation",
+            "Timestamp": "2025-05-10T12:49:55.892000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "5e46d258-2a54-4301-b6b7-7d7937e09fbd",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementVPCPublicSubnet2RouteTableAssociationCAC8BA09",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::EC2::SubnetRouteTableAssociation",
+            "Timestamp": "2025-05-10T12:49:55.887000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "18088474-4cdc-430d-a426-5ac4fb76153e",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementVPCPublicSubnet1RouteTableAssociationA39A24A4",
+            "PhysicalResourceId": "rtbassoc-fcb09d5b4b76e1a47",
+            "ResourceType": "AWS::EC2::SubnetRouteTableAssociation",
+            "Timestamp": "2025-05-10T12:49:55.878000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "729dc044-26bf-4a93-a667-02bf0f3a2901",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementVPCPublicSubnet1RouteTableAssociationA39A24A4",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::EC2::SubnetRouteTableAssociation",
+            "Timestamp": "2025-05-10T12:49:55.873000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "762d137e-5fed-4b79-9c83-0c5e7e87e6ae",
+            "StackName": "patient-management",
+            "LogicalResourceId": "APIGatewayTaskDefinitionExecutionRoleDefaultPolicy582C1C35",
+            "PhysicalResourceId": "stack-APIG-1Y073SEYPXLEK",
+            "ResourceType": "AWS::IAM::Policy",
+            "Timestamp": "2025-05-10T12:49:55.864000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "efc56ec7-5e88-457f-bc22-4ea506f78a70",
+            "StackName": "patient-management",
+            "LogicalResourceId": "APIGatewayTaskDefinitionExecutionRoleDefaultPolicy582C1C35",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::IAM::Policy",
+            "Timestamp": "2025-05-10T12:49:55.862000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "81647e32-fa25-48a4-98b5-a71e6c37c6f3",
+            "StackName": "patient-management",
+            "LogicalResourceId": "APIGatewayTaskDefinition199BB1B7",
+            "PhysicalResourceId": "arn:aws:ecs:us-east-1:000000000000:task-definition/localstackAPIGatewayTaskDefinitionF109B4B7:2",
+            "ResourceType": "AWS::ECS::TaskDefinition",
+            "Timestamp": "2025-05-10T12:49:55.827000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "244634f5-2c82-44a6-b75d-a46d3dc58b40",
+            "StackName": "patient-management",
+            "LogicalResourceId": "APIGatewayTaskDefinition199BB1B7",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::ECS::TaskDefinition",
+            "Timestamp": "2025-05-10T12:49:55.825000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "87c5e75f-e91f-401b-a59b-dc3e550aa40b",
+            "StackName": "patient-management",
+            "LogicalResourceId": "APIGatewayServiceSecurityGroup98F3B93B",
+            "PhysicalResourceId": "sg-b0fbde096827390d3",
+            "ResourceType": "AWS::EC2::SecurityGroup",
+            "Timestamp": "2025-05-10T12:49:55.734000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "d3517ab7-098b-49b0-970f-e24030e8a8d3",
+            "StackName": "patient-management",
+            "LogicalResourceId": "APIGatewayServiceSecurityGroup98F3B93B",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::EC2::SecurityGroup",
+            "Timestamp": "2025-05-10T12:49:55.731000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "c64b854c-e0d7-419e-8c0a-afe29ae73199",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientServiceTaskExecutionRoleDefaultPolicy3866E91E",
+            "PhysicalResourceId": "stack-Pati-7KS9U8P7H5QTK",
+            "ResourceType": "AWS::IAM::Policy",
+            "Timestamp": "2025-05-10T12:49:55.712000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "1b7a097a-d7aa-4b6a-bacd-cad97b1b4526",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientServiceTaskExecutionRoleDefaultPolicy3866E91E",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::IAM::Policy",
+            "Timestamp": "2025-05-10T12:49:55.710000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "a4107c38-dd09-4f31-b3da-fa449af775af",
+            "StackName": "patient-management",
+            "LogicalResourceId": "AnalyticsServiceTaskExecutionRoleDefaultPolicy99868928",
+            "PhysicalResourceId": "stack-Anal-F7QAXAOUEBLFV",
+            "ResourceType": "AWS::IAM::Policy",
+            "Timestamp": "2025-05-10T12:49:55.675000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "d1678e06-5af7-436a-84de-8c84781028da",
+            "StackName": "patient-management",
+            "LogicalResourceId": "AnalyticsServiceTaskExecutionRoleDefaultPolicy99868928",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::IAM::Policy",
+            "Timestamp": "2025-05-10T12:49:55.673000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "ae1ae451-85c8-4301-91b7-701a190ba11d",
+            "StackName": "patient-management",
+            "LogicalResourceId": "AnalyticsServiceTaskC3AFBC47",
+            "PhysicalResourceId": "arn:aws:ecs:us-east-1:000000000000:task-definition/localstackAnalyticsServiceTask353A5B10:2",
+            "ResourceType": "AWS::ECS::TaskDefinition",
+            "Timestamp": "2025-05-10T12:49:55.637000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "2cdba1dd-af22-45e5-8752-87bda5be54a4",
+            "StackName": "patient-management",
+            "LogicalResourceId": "AnalyticsServiceTaskC3AFBC47",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::ECS::TaskDefinition",
+            "Timestamp": "2025-05-10T12:49:55.636000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "7c42abe7-5cfd-4c97-b482-59c0eba63540",
+            "StackName": "patient-management",
+            "LogicalResourceId": "BillingServiceTaskExecutionRoleDefaultPolicy4F4033C9",
+            "PhysicalResourceId": "stack-Bill-YMYAP896XBIOA",
+            "ResourceType": "AWS::IAM::Policy",
+            "Timestamp": "2025-05-10T12:49:55.556000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "87c92487-bf9a-4612-9d5b-52beb44d31a9",
+            "StackName": "patient-management",
+            "LogicalResourceId": "BillingServiceTaskExecutionRoleDefaultPolicy4F4033C9",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::IAM::Policy",
+            "Timestamp": "2025-05-10T12:49:55.553000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "b7d72547-b02e-4c5f-8c83-b312adb22fde",
+            "StackName": "patient-management",
+            "LogicalResourceId": "BillingServiceTask30D9C66E",
+            "PhysicalResourceId": "arn:aws:ecs:us-east-1:000000000000:task-definition/localstackBillingServiceTaskAB0446C6:2",
+            "ResourceType": "AWS::ECS::TaskDefinition",
+            "Timestamp": "2025-05-10T12:49:55.518000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "55bcbd3f-5c15-43ce-b55e-b10627af81b3",
+            "StackName": "patient-management",
+            "LogicalResourceId": "BillingServiceTask30D9C66E",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::ECS::TaskDefinition",
+            "Timestamp": "2025-05-10T12:49:55.515000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "94e0a1f0-2820-450d-99f1-ed046609ab78",
+            "StackName": "patient-management",
+            "LogicalResourceId": "BillingServiceSecurityGroup3783AD35",
+            "PhysicalResourceId": "sg-4abcc493d500b1792",
+            "ResourceType": "AWS::EC2::SecurityGroup",
+            "Timestamp": "2025-05-10T12:49:55.401000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "31c86f52-3715-4524-8e26-788310307f00",
+            "StackName": "patient-management",
+            "LogicalResourceId": "BillingServiceSecurityGroup3783AD35",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::EC2::SecurityGroup",
+            "Timestamp": "2025-05-10T12:49:55.398000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "fda0d535-108a-474d-b200-0b634e1b9d93",
+            "StackName": "patient-management",
+            "LogicalResourceId": "AuthServiceTaskExecutionRoleDefaultPolicyF20AD0D3",
+            "PhysicalResourceId": "stack-Auth-RMWP1CAZTSLNQ",
+            "ResourceType": "AWS::IAM::Policy",
+            "Timestamp": "2025-05-10T12:49:55.360000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "a5ae52df-67ab-4ff2-9863-4eae7945862c",
+            "StackName": "patient-management",
+            "LogicalResourceId": "AuthServiceTaskExecutionRoleDefaultPolicyF20AD0D3",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::IAM::Policy",
+            "Timestamp": "2025-05-10T12:49:55.357000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "4366cb2b-3d9a-4ca1-8364-f0a40d8766de",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementVPCVPCGW1FFEFAEB",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::EC2::VPCGatewayAttachment",
+            "Timestamp": "2025-05-10T12:49:55.319000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "4f60f803-26c1-4962-bade-a89eddc3a695",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementVPCVPCGW1FFEFAEB",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::EC2::VPCGatewayAttachment",
+            "Timestamp": "2025-05-10T12:49:55.317000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "1266cf73-a536-4f00-a246-0e0db5870da3",
+            "StackName": "patient-management",
+            "LogicalResourceId": "APIGatewayServiceLBPublicListenerECSGroupF9D8CC70",
+            "PhysicalResourceId": "arn:aws:elasticloadbalancing:us-east-1:000000000000:targetgroup/tg-2409d393/2dfad8f4",
+            "ResourceType": "AWS::ElasticLoadBalancingV2::TargetGroup",
+            "Timestamp": "2025-05-10T12:49:55.309000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "ac843f3b-d16e-4aaf-883b-61cc3008b73f",
+            "StackName": "patient-management",
+            "LogicalResourceId": "APIGatewayServiceLBPublicListenerECSGroupF9D8CC70",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::ElasticLoadBalancingV2::TargetGroup",
+            "Timestamp": "2025-05-10T12:49:55.304000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "e9020252-ed3d-45a1-ab07-861f04df3d72",
+            "StackName": "patient-management",
+            "LogicalResourceId": "APIGatewayServiceLBSecurityGroup8524BFD1",
+            "PhysicalResourceId": "sg-5e17a49f93ecf27be",
+            "ResourceType": "AWS::EC2::SecurityGroup",
+            "Timestamp": "2025-05-10T12:49:55.287000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "9bbad786-fcd4-49c1-8527-e3f5287ba4d7",
+            "StackName": "patient-management",
+            "LogicalResourceId": "APIGatewayServiceLBSecurityGroup8524BFD1",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::EC2::SecurityGroup",
+            "Timestamp": "2025-05-10T12:49:55.284000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "e87c57c9-2b9f-4ff4-b833-67a459ad9477",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementClusterDefaultServiceDiscoveryNamespace72C5F264",
+            "PhysicalResourceId": "b210c227",
+            "ResourceType": "AWS::ServiceDiscovery::PrivateDnsNamespace",
+            "Timestamp": "2025-05-10T12:49:55.261000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "efe524af-3139-43df-b8a0-1dfa7bc6c1f9",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementClusterDefaultServiceDiscoveryNamespace72C5F264",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::ServiceDiscovery::PrivateDnsNamespace",
+            "Timestamp": "2025-05-10T12:49:55.243000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "323e422b-1944-4e6d-9cf3-84fc4c873bf6",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientServiceDBSecurityGroup6B97C0E5",
+            "PhysicalResourceId": "sg-9b674fb59df9f3398",
+            "ResourceType": "AWS::EC2::SecurityGroup",
+            "Timestamp": "2025-05-10T12:49:55.236000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "d638cfa6-948f-457b-ac8d-80695a6c785a",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientServiceDBSecurityGroup6B97C0E5",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::EC2::SecurityGroup",
+            "Timestamp": "2025-05-10T12:49:55.233000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "853810c8-761a-4062-bf5e-05a9cf298ba1",
+            "StackName": "patient-management",
+            "LogicalResourceId": "AuthServiceDBSecurityGroupBE6D28EB",
+            "PhysicalResourceId": "sg-0f01df1c761dab427",
+            "ResourceType": "AWS::EC2::SecurityGroup",
+            "Timestamp": "2025-05-10T12:49:55.215000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "144cf01f-ec3b-4422-8f37-33f25e3837f8",
+            "StackName": "patient-management",
+            "LogicalResourceId": "AuthServiceDBSecurityGroupBE6D28EB",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::EC2::SecurityGroup",
+            "Timestamp": "2025-05-10T12:49:55.212000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "53c352d9-d25c-4e1f-9587-3b92cccc631c",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementVPCPrivateSubnet2RouteTableBC0C3BB6",
+            "PhysicalResourceId": "rtb-6400870630c24ce98",
+            "ResourceType": "AWS::EC2::RouteTable",
+            "Timestamp": "2025-05-10T12:49:55.195000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "ad6d3deb-6387-4080-84e4-c6dea1dd5df3",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementVPCPrivateSubnet2RouteTableBC0C3BB6",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::EC2::RouteTable",
+            "Timestamp": "2025-05-10T12:49:55.192000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "d80ad048-e5df-4ed7-bcd6-2b799e188850",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementVPCPrivateSubnet2Subnet8A2E409C",
+            "PhysicalResourceId": "subnet-8512c59aeb21e63e4",
+            "ResourceType": "AWS::EC2::Subnet",
+            "Timestamp": "2025-05-10T12:49:55.177000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "acf1323b-5692-4a27-ab39-8ca2a002ad1f",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementVPCPrivateSubnet2Subnet8A2E409C",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::EC2::Subnet",
+            "Timestamp": "2025-05-10T12:49:55.171000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "457bcd2e-12b2-47fd-abe9-81aabfb40d87",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementVPCPrivateSubnet1RouteTableE0FA4385",
+            "PhysicalResourceId": "rtb-e3d7b51617a4fe63f",
+            "ResourceType": "AWS::EC2::RouteTable",
+            "Timestamp": "2025-05-10T12:49:55.132000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "34b57077-bb08-42df-8b61-3010289f0e75",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementVPCPrivateSubnet1RouteTableE0FA4385",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::EC2::RouteTable",
+            "Timestamp": "2025-05-10T12:49:55.129000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "6d95049a-b379-4446-8895-25bdbc61ccca",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementVPCPrivateSubnet1Subnet05B10E79",
+            "PhysicalResourceId": "subnet-01981e19c8f59bd9c",
+            "ResourceType": "AWS::EC2::Subnet",
+            "Timestamp": "2025-05-10T12:49:55.115000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "9cfccede-dd4a-4328-ac20-82026f464e0b",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementVPCPrivateSubnet1Subnet05B10E79",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::EC2::Subnet",
+            "Timestamp": "2025-05-10T12:49:55.111000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "89d76a2c-4b9e-45e8-95e7-bfb19d8def12",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementVPCPublicSubnet2RouteTable391C4D34",
+            "PhysicalResourceId": "rtb-eee2c7d0b9d216f90",
+            "ResourceType": "AWS::EC2::RouteTable",
+            "Timestamp": "2025-05-10T12:49:55.072000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "a552b8b5-a547-4b54-9dad-c9f01dafc291",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementVPCPublicSubnet2RouteTable391C4D34",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::EC2::RouteTable",
+            "Timestamp": "2025-05-10T12:49:55.070000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "8d4b8d3a-8462-4a7a-bfc5-8714ba739b35",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementVPCPublicSubnet2Subnet07CEC558",
+            "PhysicalResourceId": "subnet-14f43c0311f26a6b4",
+            "ResourceType": "AWS::EC2::Subnet",
+            "Timestamp": "2025-05-10T12:49:55.056000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "93b82725-36bc-4f80-950f-9a954928a25f",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementVPCPublicSubnet2Subnet07CEC558",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::EC2::Subnet",
+            "Timestamp": "2025-05-10T12:49:55.051000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "a9f9db50-df38-4fb3-84c5-c9b54bd4dfd8",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementVPCPublicSubnet1RouteTableA48D3D3E",
+            "PhysicalResourceId": "rtb-08eddf7a8a016d52a",
+            "ResourceType": "AWS::EC2::RouteTable",
+            "Timestamp": "2025-05-10T12:49:55.012000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "c0a3f376-6cd8-4146-9615-1112dec205e3",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementVPCPublicSubnet1RouteTableA48D3D3E",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::EC2::RouteTable",
+            "Timestamp": "2025-05-10T12:49:55.009000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "b5bd1dac-ab54-4124-b0fb-725048525718",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementVPCPublicSubnet1SubnetC8305E9D",
+            "PhysicalResourceId": "subnet-080b225c4dba75117",
+            "ResourceType": "AWS::EC2::Subnet",
+            "Timestamp": "2025-05-10T12:49:54.995000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "88716c9f-ef3c-4ab0-8682-fa26139188bf",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementVPCPublicSubnet1SubnetC8305E9D",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::EC2::Subnet",
+            "Timestamp": "2025-05-10T12:49:54.990000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "ecd9b1a8-715c-4363-a5a9-375e5ed28a7a",
+            "StackName": "patient-management",
+            "LogicalResourceId": "ApiGatewayLogGroupA9770429",
+            "PhysicalResourceId": "/ecs/api-gateway",
+            "ResourceType": "AWS::Logs::LogGroup",
+            "Timestamp": "2025-05-10T12:49:54.950000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "602adbca-13f8-4b4e-89bf-bc795b1eabf6",
+            "StackName": "patient-management",
+            "LogicalResourceId": "ApiGatewayLogGroupA9770429",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::Logs::LogGroup",
+            "Timestamp": "2025-05-10T12:49:54.947000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "ba4bbc23-4e8d-407a-bdcc-ba887928d2e7",
+            "StackName": "patient-management",
+            "LogicalResourceId": "APIGatewayTaskDefinitionExecutionRole555CBA21",
+            "PhysicalResourceId": "patient-management-APIGatewayTaskDefinition-db00097f",
+            "ResourceType": "AWS::IAM::Role",
+            "Timestamp": "2025-05-10T12:49:54.939000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "4cb41f0d-8c46-44d9-8d31-6a918fc62b10",
+            "StackName": "patient-management",
+            "LogicalResourceId": "APIGatewayTaskDefinitionExecutionRole555CBA21",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::IAM::Role",
+            "Timestamp": "2025-05-10T12:49:54.935000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "83bfabe6-5436-4213-bae0-dd283a8677fc",
+            "StackName": "patient-management",
+            "LogicalResourceId": "APIGatewayTaskDefinitionTaskRole894A199F",
+            "PhysicalResourceId": "patient-management-APIGatewayTaskDefinition-8436c3f1",
+            "ResourceType": "AWS::IAM::Role",
+            "Timestamp": "2025-05-10T12:49:54.912000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "245713e2-e636-44bf-bdf6-6e588106da3f",
+            "StackName": "patient-management",
+            "LogicalResourceId": "APIGatewayTaskDefinitionTaskRole894A199F",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::IAM::Role",
+            "Timestamp": "2025-05-10T12:49:54.909000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "ecabcb66-b495-4735-9400-c8b91e62637b",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientServiceTaskExecutionRole3782903B",
+            "PhysicalResourceId": "patient-management-PatientServiceTaskExecut-5415aff3",
+            "ResourceType": "AWS::IAM::Role",
+            "Timestamp": "2025-05-10T12:49:54.886000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "45ba26e6-f31b-489b-829f-3127581a7913",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientServiceTaskExecutionRole3782903B",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::IAM::Role",
+            "Timestamp": "2025-05-10T12:49:54.882000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "5212e375-6a4b-4c4b-856c-397374c2c78a",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientServiceLogGroup4A5C3809",
+            "PhysicalResourceId": "/ecs/patient-service",
+            "ResourceType": "AWS::Logs::LogGroup",
+            "Timestamp": "2025-05-10T12:49:54.859000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "fb27250b-e5a4-4d26-a7f1-3b3ada2ba0dc",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientServiceLogGroup4A5C3809",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::Logs::LogGroup",
+            "Timestamp": "2025-05-10T12:49:54.856000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "2265c6ee-3370-4693-9ba7-51ab4faa02ae",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientServiceTaskTaskRole4FB5B4E2",
+            "PhysicalResourceId": "patient-management-PatientServiceTaskTaskRo-0876cc4f",
+            "ResourceType": "AWS::IAM::Role",
+            "Timestamp": "2025-05-10T12:49:54.849000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "e66bbb62-b823-4f31-9359-ad5f801d01e3",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientServiceTaskTaskRole4FB5B4E2",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::IAM::Role",
+            "Timestamp": "2025-05-10T12:49:54.841000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "83b2615a-c4f6-41b0-a3de-b03d640dab7d",
+            "StackName": "patient-management",
+            "LogicalResourceId": "AnalyticsServiceTaskExecutionRoleBAF654B2",
+            "PhysicalResourceId": "patient-management-AnalyticsServiceTaskExec-e94d5118",
+            "ResourceType": "AWS::IAM::Role",
+            "Timestamp": "2025-05-10T12:49:54.818000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "d7d07e5e-f11d-4752-acb5-f4550b7081c0",
+            "StackName": "patient-management",
+            "LogicalResourceId": "AnalyticsServiceTaskExecutionRoleBAF654B2",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::IAM::Role",
+            "Timestamp": "2025-05-10T12:49:54.814000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "ee9d950e-1777-423d-a6ca-32158e4de26f",
+            "StackName": "patient-management",
+            "LogicalResourceId": "AnalyticsServiceLogGroupBD82F12A",
+            "PhysicalResourceId": "/ecs/analytics-service",
+            "ResourceType": "AWS::Logs::LogGroup",
+            "Timestamp": "2025-05-10T12:49:54.791000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "d81d6869-d14a-4af6-a0b7-ec3bfcd2b930",
+            "StackName": "patient-management",
+            "LogicalResourceId": "AnalyticsServiceLogGroupBD82F12A",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::Logs::LogGroup",
+            "Timestamp": "2025-05-10T12:49:54.788000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "677b5c83-155d-4a26-93b6-4e23ccdd1e68",
+            "StackName": "patient-management",
+            "LogicalResourceId": "AnalyticsServiceTaskTaskRole1ABB10CB",
+            "PhysicalResourceId": "patient-management-AnalyticsServiceTaskTask-16414989",
+            "ResourceType": "AWS::IAM::Role",
+            "Timestamp": "2025-05-10T12:49:54.781000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "1fac56f3-8743-4d99-afa8-3a9881844854",
+            "StackName": "patient-management",
+            "LogicalResourceId": "AnalyticsServiceTaskTaskRole1ABB10CB",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::IAM::Role",
+            "Timestamp": "2025-05-10T12:49:54.777000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "50f74a58-5351-40d8-9f11-dfb7c78a2d9d",
+            "StackName": "patient-management",
+            "LogicalResourceId": "BillingServiceTaskExecutionRole11FE8DE2",
+            "PhysicalResourceId": "patient-management-BillingServiceTaskExecut-13c56eb0",
+            "ResourceType": "AWS::IAM::Role",
+            "Timestamp": "2025-05-10T12:49:54.754000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "b136b50f-3017-4ec7-8a74-008a54cd3995",
+            "StackName": "patient-management",
+            "LogicalResourceId": "BillingServiceTaskExecutionRole11FE8DE2",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::IAM::Role",
+            "Timestamp": "2025-05-10T12:49:54.751000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "71c7f4ec-ace2-436a-8f47-7ef274ec8472",
+            "StackName": "patient-management",
+            "LogicalResourceId": "BillingServiceLogGroupDD61E740",
+            "PhysicalResourceId": "/ecs/billing-service",
+            "ResourceType": "AWS::Logs::LogGroup",
+            "Timestamp": "2025-05-10T12:49:54.728000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "99a28673-d6cd-432c-8eab-b01e2806ae20",
+            "StackName": "patient-management",
+            "LogicalResourceId": "BillingServiceLogGroupDD61E740",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::Logs::LogGroup",
+            "Timestamp": "2025-05-10T12:49:54.725000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "2e2346d1-2ad1-4428-a878-e731779358c6",
+            "StackName": "patient-management",
+            "LogicalResourceId": "BillingServiceTaskTaskRole7A547BBF",
+            "PhysicalResourceId": "patient-management-BillingServiceTaskTaskRo-76dde2c2",
+            "ResourceType": "AWS::IAM::Role",
+            "Timestamp": "2025-05-10T12:49:54.718000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "9c461140-6eef-4034-9bae-005f8dfcbcb1",
+            "StackName": "patient-management",
+            "LogicalResourceId": "BillingServiceTaskTaskRole7A547BBF",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::IAM::Role",
+            "Timestamp": "2025-05-10T12:49:54.714000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "4b7f76e5-f125-481d-817f-f76bf2fc17d6",
+            "StackName": "patient-management",
+            "LogicalResourceId": "AuthServiceLogGroup34125B38",
+            "PhysicalResourceId": "/ecs/auth-service",
+            "ResourceType": "AWS::Logs::LogGroup",
+            "Timestamp": "2025-05-10T12:49:54.691000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "a9d6310a-9b10-4c3c-85d8-9a5c652cf1f2",
+            "StackName": "patient-management",
+            "LogicalResourceId": "AuthServiceLogGroup34125B38",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::Logs::LogGroup",
+            "Timestamp": "2025-05-10T12:49:54.688000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "ada814ff-4f07-477d-971d-87b8d179cab6",
+            "StackName": "patient-management",
+            "LogicalResourceId": "AuthServiceTaskExecutionRoleA1258495",
+            "PhysicalResourceId": "patient-management-AuthServiceTaskExecution-6110418a",
+            "ResourceType": "AWS::IAM::Role",
+            "Timestamp": "2025-05-10T12:49:54.680000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "c669248b-fb27-43cb-9055-33f861977ea7",
+            "StackName": "patient-management",
+            "LogicalResourceId": "AuthServiceTaskExecutionRoleA1258495",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::IAM::Role",
+            "Timestamp": "2025-05-10T12:49:54.676000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "50c04b6e-deca-4bb9-86b9-9d5f875fc689",
+            "StackName": "patient-management",
+            "LogicalResourceId": "AuthServiceTaskTaskRoleE466B974",
+            "PhysicalResourceId": "patient-management-AuthServiceTaskTaskRoleE-01c8d5a3",
+            "ResourceType": "AWS::IAM::Role",
+            "Timestamp": "2025-05-10T12:49:54.653000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "71dfd266-0379-4b32-9c64-faaf24a941e4",
+            "StackName": "patient-management",
+            "LogicalResourceId": "AuthServiceTaskTaskRoleE466B974",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::IAM::Role",
+            "Timestamp": "2025-05-10T12:49:54.648000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "4fc179ec-485a-4e82-ad47-51d6e7f9ef44",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementCluster98E10F8D",
+            "PhysicalResourceId": "PatientManagementCluster98E10F8D-5488476a",
+            "ResourceType": "AWS::ECS::Cluster",
+            "Timestamp": "2025-05-10T12:49:54.625000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "d9c90e09-bc64-4390-8215-944da42c4ee0",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementCluster98E10F8D",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::ECS::Cluster",
+            "Timestamp": "2025-05-10T12:49:54.624000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "bbc9d71f-89f5-4191-b3a1-b7f3aff5c217",
+            "StackName": "patient-management",
+            "LogicalResourceId": "localstackPatientServiceDBSecret20E0A9443fdaad7efa858a3daf9490cf0a702aeb",
+            "PhysicalResourceId": "arn:aws:secretsmanager:us-east-1:000000000000:secret:patient-management-localstackPatientService-1417bcd7-MCMDLp",
+            "ResourceType": "AWS::SecretsManager::Secret",
+            "Timestamp": "2025-05-10T12:49:54.621000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "fd552791-7bd0-44f3-8d95-0108b1c8ac69",
+            "StackName": "patient-management",
+            "LogicalResourceId": "localstackPatientServiceDBSecret20E0A9443fdaad7efa858a3daf9490cf0a702aeb",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::SecretsManager::Secret",
+            "Timestamp": "2025-05-10T12:49:54.618000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "e845a5ac-5873-415b-9728-94eda8443b6f",
+            "StackName": "patient-management",
+            "LogicalResourceId": "localstackAuthServiceDBSecretE93C53FD3fdaad7efa858a3daf9490cf0a702aeb",
+            "PhysicalResourceId": "arn:aws:secretsmanager:us-east-1:000000000000:secret:patient-management-localstackAuthServiceDBS-8ef8fad7-nCnBWJ",
+            "ResourceType": "AWS::SecretsManager::Secret",
+            "Timestamp": "2025-05-10T12:49:54.594000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "3b2c4ab3-fe0c-4253-8dc6-f4dd614eac14",
+            "StackName": "patient-management",
+            "LogicalResourceId": "localstackAuthServiceDBSecretE93C53FD3fdaad7efa858a3daf9490cf0a702aeb",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::SecretsManager::Secret",
+            "Timestamp": "2025-05-10T12:49:54.588000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "13f6d877-e68d-4a43-b5b4-d8a40f0cd825",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementVPCPublicSubnet2EIP208E0C4A",
+            "PhysicalResourceId": "127.202.91.103-eipalloc-34eba67100a4bdff1",
+            "ResourceType": "AWS::EC2::EIP",
+            "Timestamp": "2025-05-10T12:49:54.565000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "8cc2215d-be95-49b8-8a41-5d22813edba0",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementVPCPublicSubnet2EIP208E0C4A",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::EC2::EIP",
+            "Timestamp": "2025-05-10T12:49:54.563000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "c83a53d6-72df-4ccb-8e60-71f87e674a7e",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementVPCPublicSubnet1EIPC113BD7F",
+            "PhysicalResourceId": "127.247.182.232-eipalloc-22dcefaf154f8d4db",
+            "ResourceType": "AWS::EC2::EIP",
+            "Timestamp": "2025-05-10T12:49:54.551000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "0a4ada88-532e-4025-a017-ee5a8a038630",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementVPCPublicSubnet1EIPC113BD7F",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::EC2::EIP",
+            "Timestamp": "2025-05-10T12:49:54.548000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "86a0d3d2-7334-416e-b254-7a80cdf1f7bb",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementVPCIGWA0746919",
+            "PhysicalResourceId": "igw-d8d60900719fdf2fb",
+            "ResourceType": "AWS::EC2::InternetGateway",
+            "Timestamp": "2025-05-10T12:49:54.536000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "760b6765-de3d-49c3-a1c3-371fce3eafd9",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementVPCIGWA0746919",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::EC2::InternetGateway",
+            "Timestamp": "2025-05-10T12:49:54.534000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "6b0aaea4-5780-4c79-96a8-230787f4b725",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementVPC522067E7",
+            "PhysicalResourceId": "vpc-b86e7a394c334ed9f",
+            "ResourceType": "AWS::EC2::VPC",
+            "Timestamp": "2025-05-10T12:49:54.522000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "7ea2dead-2e15-4279-bb6b-702e2924daa7",
+            "StackName": "patient-management",
+            "LogicalResourceId": "PatientManagementVPC522067E7",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::EC2::VPC",
+            "Timestamp": "2025-05-10T12:49:54.502000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "d2a48584-514b-4892-9b79-276b96f6d76b",
+            "StackName": "patient-management",
+            "LogicalResourceId": "patient-management",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::CloudFormation::Stack",
+            "Timestamp": "2025-05-10T12:49:54.476000+00:00",
+            "ResourceStatus": "CREATE_IN_PROGRESS"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "EventId": "53c39197-a9dd-4d1b-bb15-11a74c8e8eb7",
+            "StackName": "patient-management",
+            "LogicalResourceId": "patient-management",
+            "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:000000000000:stack/patient-management/30925ccf",
+            "ResourceType": "AWS::CloudFormation::Stack",
+            "Timestamp": "2025-05-10T12:49:54.451000+00:00",
+            "ResourceStatus": "REVIEW_IN_PROGRESS"
+        }
+    ]
+}
